@@ -1,0 +1,2 @@
+This is my first file in New Repo
+repo name = Gol-D-Guts
